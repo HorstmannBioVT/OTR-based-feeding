@@ -36,7 +36,6 @@ class PumpParameterDialog:
         # Parameter entries
         entries = [
             ("Reactor Volume (L):", "volume_entry", 1),
-            ("Glucose Feed Concentration (g/L):", "glucose_entry", 500),
             ("Pump Slope (mL/h):", "m_entry", 16.98),
             ("Pump Offset (mL):", "n_entry", 0),
             (
@@ -107,7 +106,6 @@ class PumpParameterDialog:
 
         try:
             volume = float(self.volume_entry.get())
-            glucose = float(self.glucose_entry.get())
             m = float(self.m_entry.get())
             n = float(self.n_entry.get())
             otr_to_glucose_factor = float(
@@ -122,7 +120,6 @@ class PumpParameterDialog:
 
             self.result = (
                 volume,
-                glucose,
                 m,
                 n,
                 log_file,
